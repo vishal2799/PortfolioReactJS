@@ -32,6 +32,18 @@ import {
 } from 'react-icons/fa';
 import { FaXTwitter } from 'react-icons/fa6';
 import { IoLogoJavascript } from 'react-icons/io5';
+import OnkarCard from '../assets/images/onkar-card.jpg';
+import Onkar1 from '../assets/images/onkar-1.jpg';
+import Onkar2 from '../assets/images/onkar-2.jpg';
+import Onkar3 from '../assets/images/onkar-3.jpg';
+import SukoonCard from '../assets/images/sukoon-card.jpg';
+import Sukoon1 from '../assets/images/sukoon-1.jpg';
+import Sukoon2 from '../assets/images/sukoon-2.jpg';
+import Sukoon3 from '../assets/images/sukoon-3.jpg';
+import LitecloudCard from '../assets/images/litecloud-card.jpg';
+import Litecloud1 from '../assets/images/litecloud-1.jpg';
+import Litecloud2 from '../assets/images/litecloud-2.jpg';
+import Litecloud3 from '../assets/images/litecloud-3.jpg';
 
 export const navLinks = [
   { id: 1, label: 'About', url: '/about' },
@@ -265,12 +277,45 @@ export const servicesSkills = [
 
 export const portfolioItems = [
   {
+    id: 4,
+    image: SukoonCard,
+    title: 'Sukoon Fragrance',
+    desc: 'Online Store',
+    images: [Sukoon1, Sukoon2, Sukoon3],
+    link: 'https://sukoonfragrance.com',
+    tags: ['2026', 'Shopify', 'Online store'],
+    longdesc:
+      'An online store for an Indian attar and perfume brand, built on Shopify with a customised theme. Shoppers can filter scents by mood, choose a size, and pay by UPI or card.',
+  },
+  {
+    id: 5,
+    image: OnkarCard,
+    title: 'ONKAR Vastu',
+    desc: 'Website',
+    images: [Onkar1, Onkar2, Onkar3],
+    link: 'https://www.twaritachouhan.com',
+    tags: ['2026', 'Next.js', 'Website'],
+    longdesc:
+      'A website for a Vastu consultant in Mumbai, in English and Hindi. Visitors can book a consultation, message on WhatsApp, browse products, and read guides on home and office Vastu.',
+  },
+  {
+    id: 6,
+    image: LitecloudCard,
+    title: 'LiteCloud',
+    desc: 'Website',
+    images: [Litecloud1, Litecloud2, Litecloud3],
+    link: 'https://litecloudtechnology.com',
+    tags: ['2026', 'Next.js', 'Website'],
+    longdesc:
+      'The website for LiteCloud, where I work. It explains a practice management product for accounting and consulting firms, with a page for each module and a way to book a demo. Built with Next.js and Tailwind CSS as a fast static site.',
+  },
+  {
     id: 1,
     image: Home,
     title: 'Budget Tracker Solution',
     desc: 'Power Platform',
     images: [Home, CreateBudget, CreateExpense],
-    tags: ['2024', 'Power Platform', 'Portfoliio'],
+    tags: ['2024', 'Power Platform', 'Portfolio'],
     longdesc:
       'The Budget Tracker is a Power Platform solution that helps users manage their budgets and expenses effectively. It features a Canvas app with five interactive screens, two Dataverse tables for data management, and a Power Automate flow to notify users when expenses exceed 90% of the allocated budget.',
   },

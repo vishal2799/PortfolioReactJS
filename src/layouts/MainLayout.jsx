@@ -123,7 +123,7 @@ const MainLayout = () => {
               {/* Footer (scrollable along with content) */}
               <section className='px-6 py-6 flex justify-between items-center border-t border-[#ffffff1a]'>
                 <div className='text-xs font-medium text-[#ffffff4d]'>
-                  © 2024, All Rights Reserved
+                  © 2027, All Rights Reserved
                 </div>
                 <a
                   href=''
