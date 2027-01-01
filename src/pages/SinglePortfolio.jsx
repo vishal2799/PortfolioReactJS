@@ -44,13 +44,15 @@ const SinglePortfolio = () => {
             </div>
           </div>
           <div>
-            <a
-              href={filteredItems[0]?.link}
-              className='w-fit flex items-center max-w-full justify-center gap-[6px] px-4 py-3 rounded-[10px] bg-white bg-opacity-10 hover:bg-opacity-20 text-sm font-medium text-white text-opacity-65 border border-white border-opacity-5'
-            >
-              View Live
-              <FiArrowUpRight className='text-base' />
-            </a>
+            {filteredItems[0]?.link && (
+              <a
+                href={filteredItems[0]?.link}
+                className='w-fit flex items-center max-w-full justify-center gap-[6px] px-4 py-3 rounded-[10px] bg-white bg-opacity-10 hover:bg-opacity-20 text-sm font-medium text-white text-opacity-65 border border-white border-opacity-5'
+              >
+                View Live
+                <FiArrowUpRight className='text-base' />
+              </a>
+            )}
           </div>
         </div>
       </section>

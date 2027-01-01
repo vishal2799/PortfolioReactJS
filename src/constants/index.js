@@ -18,12 +18,6 @@ import {
   PowerPlatform,
   PowerApps,
   PowerAutomate,
-  Home2,
-  CreateTicket,
-  EditDetail,
-  Ecom,
-  Ecom2,
-  Ecom3,
 } from '../assets/images';
 import {
   FaInstagram,
@@ -276,32 +270,9 @@ export const portfolioItems = [
     title: 'Budget Tracker Solution',
     desc: 'Power Platform',
     images: [Home, CreateBudget, CreateExpense],
-    link: 'https://github.com/vishal2799/EcommerceReactJS',
     tags: ['2024', 'Power Platform', 'Portfoliio'],
     longdesc:
       'The Budget Tracker is a Power Platform solution that helps users manage their budgets and expenses effectively. It features a Canvas app with five interactive screens, two Dataverse tables for data management, and a Power Automate flow to notify users when expenses exceed 90% of the allocated budget.',
-  },
-  {
-    id: 2,
-    image: Ecom,
-    title: 'Ecommerce with ReactJS',
-    desc: 'Website',
-    images: [Ecom, Ecom2, Ecom3],
-    link: 'https://github.com/vishal2799/EcommerceReactJS',
-    tags: ['2024', 'Website', 'Portfolio'],
-    longdesc:
-      'Developed a dynamic e-commerce platform using React, enabling seamless product browsing, cart management, and checkout. Integrated a robust backend to handle product data and user authentication. Enhanced user experience with responsive design, ensuring compatibility across devices. Optimized for performance, offering efficient navigation and fast load times.',
-  },
-  {
-    id: 3,
-    image: Home2,
-    title: 'Service Desk Canvas App',
-    desc: 'Power Platform',
-    images: [Home2, CreateTicket, EditDetail],
-    link: 'https://github.com/vishal2799/PowerApps-Ticket-Management',
-    tags: ['2024', 'Power Platform', 'Portfolio'],
-    longdesc:
-      'This Power Apps-based Service Desk app allows users to manage and track service tickets. The app integrates with SharePoint to store and retrieve ticket data. The app consists of three main screens: Home, Detail/Edit, and Create.',
   },
 ];
 
